@@ -21,10 +21,10 @@
     "dotenv": "^17.4.2",
     "ky": "latest",
     "lucide-react": "latest",
-    "next": "16.4.5",
+    "next": "16.5.1",
     "pg": "^8.21.0",
-    "react": "latest",
-    "react-dom": "latest",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "zod": "4.6.6"
   },
   "devDependencies": {
@@ -47,6 +47,9 @@
     "hono": "4.13.16",
     "mysql2": "3.23.1",
     "valibot": "1.4.2",
-    "postcss": "^8.5.10"
+    "postcss": "^8.5.10",
+    "@prisma/config": {
+      "effect": "3.22.6"
+    }
   }
 }
