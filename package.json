@@ -21,7 +21,7 @@
     "dotenv": "^17.4.2",
     "ky": "latest",
     "lucide-react": "latest",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "pg": "^8.21.0",
     "react": "19.2.9",
     "react-dom": "19.2.9",
